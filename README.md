@@ -21,17 +21,26 @@
 
 ## 安装
 
-在 DSH 中通过插件管理器安装（本地目录或打包后的 tgz）：
+**方式一（推荐）：插件市场搜索**
+
+在 DSH 左侧打开「插件 → 插件市场」，搜索 `赛博绿` 或 `dsh-cyber-green-theme`，点安装即可。
+
+市场页：https://awesome-dsh-plugin.com/p/1165655527-dot/dsh-cyber-green-theme/
+
+**方式二：命令行**
+
+```bash
+dsh plugin --profile <profile> add dsh-cyber-green-theme
+```
+
+**方式三：本地目录 / tgz（开发调试用）**
 
 ```
 plugin_manager: install_bundle, target: <本目录绝对路径或 tgz>
 ```
+**推荐同时安装 `dsh-claude-style`**（排版层，本主题是配色层，两者互补）：
 
-或在「插件 → 添加插件」中选择本目录。
-
-**推荐同时安装 `dsh-claude-style`**：
-
-```
+```bash
 dsh plugin --profile <profile> add dsh-claude-style
 ```
 
