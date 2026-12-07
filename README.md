@@ -38,6 +38,7 @@ dsh plugin --profile <profile> add dsh-cyber-green-theme
 ```
 plugin_manager: install_bundle, target: <本目录绝对路径或 tgz>
 ```
+
 **推荐同时安装 `dsh-claude-style`**（排版层，本主题是配色层，两者互补）：
 
 ```bash
